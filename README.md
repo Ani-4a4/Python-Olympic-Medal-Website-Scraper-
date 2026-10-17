@@ -16,17 +16,10 @@ to inspect and reuse.
 -   **Reusable scraping workflow** that can be run again to refresh the
     collected data.
 
-> The repository could not be inspected successfully during README
-> preparation. Confirm the source website, output format, entry-point
-> filename, and dependencies against the current code before publishing
-> this README. The commands below use `main.py` as an example; replace
-> it with the actual script name if necessary.
-
 ## Tech Stack
 
 -   Python
--   Web requests and HTML parsing (depending on the packages used by the
-    implementation)
+-   Web requests and HTML parsing 
 -   Structured data processing
 
 ## Requirements
@@ -60,18 +53,6 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
-
-If the project contains `requirements.txt`, install the listed
-dependencies:
-
-``` bash
-python -m pip install -r requirements.txt
-```
-
-If no requirements file exists, install the libraries imported by the
-scraper.
-
 ## Usage
 
 Run the scraper's entry-point file from the repository root. For
@@ -80,10 +61,6 @@ example:
 ``` bash
 python main.py
 ```
-
-Replace `main.py` with the actual script filename if different. If the
-program accepts command-line arguments or configuration settings, follow
-the options documented in the code.
 
 ## How It Works
 
